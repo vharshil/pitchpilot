@@ -1,0 +1,44 @@
+{
+  "name": "pitchpilot",
+  "version": "1.0.0",
+  "description": "AI sales call coach: scores sales calls against a rubric with grounded LLM feedback, full-text search over transcripts, and objection analytics.",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "dev:worker": "tsx watch src/worker.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server.js",
+    "start:worker": "node dist/worker.js",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "seed": "tsx scripts/seed.ts",
+    "eval:make": "tsx scripts/make-eval-set.ts",
+    "eval": "tsx scripts/eval.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "@aws-sdk/client-s3": "^3.1187.0",
+    "@elastic/elasticsearch": "^8.19.2",
+    "bullmq": "^6.7.13",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ioredis": "^6.1.1",
+    "mongoose": "^9.13.3",
+    "multer": "^2.5.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.11",
+    "@types/supertest": "^7.2.1",
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2",
+    "ts-jest": "^29.4.15",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+uploads/
+.env
+*.log
+dump.rdb
+
+.early.coverage
