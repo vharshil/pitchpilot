@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PitchPilot · AI Sales Call Coach</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2430; --muted:#667085; --line:#e4e7ec; --accent:#3b5bdb; --good:#2f9e44; --warn:#e8590c; --bad:#c92a2a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:16px 28px; background:var(--card); border-bottom:1px solid var(--line); display:flex; gap:24px; align-items:center; }
+  header h1 { font-size:18px; margin:0; }
+  nav button { background:none; border:0; padding:6px 10px; font:inherit; color:var(--muted); cursor:pointer; border-radius:6px; }
+  nav button.active { background:#eef2ff; color:var(--accent); font-weight:600; }
+  main { max-width:1100px; margin:24px auto; padding:0 20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:16px; }
+  label { display:block; font-size:13px; color:var(--muted); margin:10px 0 4px; }
+  input, textarea, select { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:6px; font:inherit; }
+  textarea { min-height:220px; font-family: ui-monospace, monospace; font-size:13px; }
+  .row { display:flex; gap:12px; } .row > * { flex:1; }
+  button.primary { margin-top:14px; background:var(--accent); color:#fff; border:0; padding:9px 16px; border-radius:6px; font:inherit; cursor:pointer; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.03em; }
+  tr.click { cursor:pointer; } tr.click:hover { background:#f9fafb; }
+  .pill { display:inline-block; padding:1px 8px; border-radius:99px; font-size:12px; background:#eef2ff; color:var(--accent); margin:0 4px 4px 0; }
+  .status-scored { color:var(--good); } .status-failed { color:var(--bad); } .status-queued, .status-processing { color:var(--warn); }
+  .score { font-size:32px; font-weight:700; }
+  .muted { color:var(--muted); font-size:13px; }
+  .warn { color:var(--warn); font-size:13px; }
+  blockquote { margin:4px 0; padding:4px 10px; border-left:3px solid var(--line); color:#344054; font-size:14px; }
+  mark { background:#fff3bf; }
+  .bar { height:8px; background:#eef2ff; border-radius:4px; } .bar > div { height:100%; background:var(--accent); border-radius:4px; }
+  .hidden { display:none; }
+  .err { color:var(--bad); margin-top:8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎯 PitchPilot</h1>
+  <nav>
+    <button data-tab="upload" class="active">Upload</button>
+    <button data-tab="calls">Calls</button>
+    <button data-tab="search">Search</button>
+    <button data-tab="analytics">Analytics</button>
+  </nav>
+</header>
+<main>
+  <section id="tab-upload">
+    <div class="card">
+      <h2>Score a sales call</h2>
+      <p class="muted">Paste a transcript with one turn per line, e.g. <code>Rep: …</code> and <code>Customer: …</code>.</p>
+      <form id="upload-form">
+        <div class="row">
+          <div><label>Title</label><input name="title" required placeholder="Acme intro call" /></div>
+          <div><label>Rep name</label><input name="repName" required placeholder="Priya" /></div>
+          <div><label>Customer</label><input name="customer" placeholder="Acme Retail" /></div>
+        </div>
+        <label>Transcript</label>
+        <textarea name="transcript" required>Rep: Thanks for joining. How do you onboard new reps today?
+Customer: Mostly shadowing senior reps. It takes about four months.
+Rep: So what I'm hearing is ramp time is the main pain for your team.
+Customer: Yes. Honestly though, the price feels expensive for a team our size.
+Rep: I understand, that's a fair point. Many teams see ROI within one quarter because ramp time drops.
+Rep: Can we book a demo on Thursday at 3 pm? I will send you the calendar invite today.
+Customer: Sounds good.</textarea>
+        <button class="primary" type="submit">Upload &amp; score</button>
+        <div id="upload-error" class="err"></div>
+      </form>
+    </div>
+  </section>
+
+  <section id="tab-calls" class="hidden">
+    <div class="card">
+      <h2>Recent calls</h2>
+      <table><thead><tr><th>Title</th><th>Rep</th><th>Status</th><th>Score</th><th>Talk ratio</th></tr></thead><tbody id="calls-body"></tbody></table>
+    </div>
+    <div id="call-detail"></div>
+  </section>
+
+  <section id="tab-search" class="hidden">
+    <div class="card">
+      <form id="search-form" class="row">
+        <div><label>Search transcripts</label><input name="q" placeholder="e.g. budget, competitor, calendar invite" /></div>
+        <div><label>Rep</label><input name="rep" placeholder="any" /></div>
+        <div><label>Objection</label>
+          <select name="objection"><option value="">any</option><option>pricing</option><option>timing</option><option>competitor</option><option>authority</option><option>need</option><option>other</option></select>
+        </div>
+        <div style="flex:0 0 auto; align-self:flex-end"><button class="primary" type="submit">Search</button></div>
+      </form>
+    </div>
+    <div id="search-results"></div>
+  </section>
+
+  <section id="tab-analytics" class="hidden">
+    <div class="row">
+      <div class="card"><h2>Objections</h2><div id="objections"></div></div>
+      <div class="card"><h2>Reps</h2><div id="reps"></div></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const api = async (path, opts) => {
+  const res = await fetch(path, opts);
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(body.error + (body.details ? ': ' + body.details.map((d) => `${d.path} ${d.message}`).join(', ') : ''));
+  return body;
+};
+
+function show(tab) {
+  document.querySelectorAll('nav button').forEach((b) => b.classList.toggle('active', b.dataset.tab === tab));
+  document.querySelectorAll('main > section').forEach((s) => s.classList.toggle('hidden', s.id !== 'tab-' + tab));
+  if (tab === 'calls') loadCalls();
+  if (tab === 'analytics') loadAnalytics();
+}
+document.querySelectorAll('nav button').forEach((b) => (b.onclick = () => show(b.dataset.tab)));
+
+$('#upload-form').onsubmit = async (e) => {
+  e.preventDefault();
+  $('#upload-error').textContent = '';
+  try {
+    const data = Object.fromEntries(new FormData(e.target));
+    const { id } = await api('/api/calls', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
+    show('calls');
+    openCall(id);
+  } catch (err) { $('#upload-error').textContent = err.message; }
+};
+
+async function loadCalls() {
+  const calls = await api('/api/calls?limit=50');
+  $('#calls-body').innerHTML = calls.map((c) => `
+    <tr class="click" data-id="${c.id}">
+      <td>${esc(c.title)}</td><td>${esc(c.repName)}</td>
+      <td class="status-${c.status}">${c.status}</td>
+      <td>${c.overallScore ?? '–'}</td><td>${Math.round(c.metrics.repTalkRatio * 100)}%</td>
+    </tr>`).join('') || '<tr><td colspan="5" class="muted">No calls yet.</td></tr>';
+  document.querySelectorAll('#calls-body tr.click').forEach((tr) => (tr.onclick = () => openCall(tr.dataset.id)));
+}
+
+let pollTimer;
+async function openCall(id) {
+  clearTimeout(pollTimer);
+  const c = await api('/api/calls/' + id);
+  const el = $('#call-detail');
+  if (c.status === 'queued' || c.status === 'processing') {
+    el.innerHTML = `<div class="card"><h2>${esc(c.title)}</h2><p class="status-${c.status}">Scoring… (${c.status})</p></div>`;
+    pollTimer = setTimeout(() => { openCall(id); loadCalls(); }, 1500);
+    return;
+  }
+  if (c.status === 'failed') {
+    el.innerHTML = `<div class="card"><h2>${esc(c.title)}</h2><p class="err">Scoring failed: ${esc(c.error)}</p></div>`;
+    return;
+  }
+  const g = c.grounding;
+  el.innerHTML = `
+    <div class="card">
+      <div class="row">
+        <div><h2>${esc(c.title)}</h2><div class="muted">${esc(c.repName)} · ${esc(c.customer)} · model ${esc(c.model)}</div><p>${esc(c.scorecard.summary)}</p></div>
+        <div style="flex:0 0 140px; text-align:right"><div class="score">${c.overallScore}</div><div class="muted">overall / 100</div></div>
+      </div>
+      <p class="muted">Rep talk ratio ${Math.round(c.metrics.repTalkRatio * 100)}% · rep questions ${c.metrics.repQuestions} · longest monologue ${c.metrics.longestRepMonologueWords} words</p>
+      <p class="muted">Grounding check: ${g.evidenceGrounded}/${g.evidenceTotal} quotes verified, ${g.evidenceRejected + g.objectionsRejected} rejected as not in transcript.</p>
+    </div>
+    <div class="card"><h3>Rubric</h3><table><thead><tr><th>Criterion</th><th>Score</th><th>Coaching</th></tr></thead><tbody>
+      ${c.scorecard.criteria.map((r) => `<tr><td>${r.criterion.replace('_', ' ')}</td><td><b>${r.score}</b>/5</td><td>${esc(r.feedback)}
+        ${r.unsupported ? '<div class="warn">⚠ evidence cited by the model was not found in the transcript</div>' : ''}
+        ${r.evidence.map((e) => `<blockquote>“${esc(e.quote)}” <span class="muted">[line ${e.segment}]</span></blockquote>`).join('')}</td></tr>`).join('')}
+    </tbody></table></div>
+    <div class="card"><h3>Objections</h3>${c.scorecard.objections.length ? c.scorecard.objections.map((o) => `
+      <div><span class="pill">${o.category}</span> ${o.handled ? '<span class="status-scored">handled</span>' : '<span class="status-failed">not handled</span>'}
+      <blockquote>“${esc(o.quote)}”</blockquote></div>`).join('') : '<p class="muted">None raised.</p>'}</div>
+    <div class="card"><h3>Transcript</h3>${c.segments.map((s) => `<div><span class="muted">[${s.index}] ${esc(s.label)}:</span> ${esc(s.text)}</div>`).join('')}</div>`;
+}
+
+$('#search-form').onsubmit = async (e) => {
+  e.preventDefault();
+  const params = new URLSearchParams([...new FormData(e.target)].filter(([, v]) => v));
+  try {
+    const r = await api('/api/search?' + params);
+    $('#search-results').innerHTML = `<p class="muted">${r.total} result(s)${r.cached ? ' · served from cache' : ''}</p>` +
+      r.hits.map((h) => `<div class="card"><b>${esc(h.title)}</b> <span class="muted">${esc(h.repName)} · score ${h.overallScore ?? '–'}</span>
+        <div>${h.objectionCategories.map((o) => `<span class="pill">${o}</span>`).join('')}</div>
+        ${h.highlights.map((x) => `<blockquote>${esc(x).replaceAll('&lt;mark&gt;', '<mark>').replaceAll('&lt;/mark&gt;', '</mark>')}</blockquote>`).join('')}</div>`).join('');
+  } catch (err) { $('#search-results').innerHTML = `<p class="err">${esc(err.message)}</p>`; }
+};
+
+async function loadAnalytics() {
+  const a = await api('/api/analytics');
+  const max = Math.max(1, ...a.objections.map((o) => o.count));
+  $('#objections').innerHTML = a.objections.map((o) => `
+    <div style="margin:10px 0"><div class="row"><b>${o.category}</b><span class="muted" style="text-align:right">${o.count} · ${Math.round(o.handledRate * 100)}% handled</span></div>
+    <div class="bar"><div style="width:${(o.count / max) * 100}%"></div></div></div>`).join('') || '<p class="muted">No data yet.</p>';
+  $('#reps').innerHTML = `<table><thead><tr><th>Rep</th><th>Calls</th><th>Avg score</th><th>Talk ratio</th></tr></thead><tbody>` +
+    a.reps.map((r) => `<tr><td>${esc(r.repName)}</td><td>${r.calls}</td><td>${r.avgScore ?? '–'}</td><td>${r.avgTalkRatio == null ? '–' : Math.round(r.avgTalkRatio * 100) + '%'}</td></tr>`).join('') + '</tbody></table>';
+}
+</script>
+</body>
+</html>
