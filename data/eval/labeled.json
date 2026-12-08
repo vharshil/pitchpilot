@@ -1,0 +1,743 @@
+[
+  {
+    "title": "Zenith Pharma intro call #1001",
+    "repName": "Priya",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: Our onboarding platform has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: We are too busy right now, maybe next quarter.\nRep: Okay, I will call you later then.\nCustomer: We already use another vendor for training.\nRep: Our product is better than theirs.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 2,
+      "objection_handling": 2,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "timing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1002",
+    "repName": "Meera",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: We use spreadsheets and shadowing.\nRep: Our sales coaching suite has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 2,
+      "objection_handling": 3,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1003",
+    "repName": "Arjun",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Ramp takes around four months.\nRep: How do you measure whether training is actually working?\nCustomer: We use spreadsheets and shadowing.\nRep: What would success look like for you six months from now?\nCustomer: Ramp takes around four months.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: We already use another vendor for training.\nRep: Our product is better than theirs.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 1,
+      "next_steps": 5,
+      "objections": [
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1004",
+    "repName": "Priya",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: It is mostly manual and slow.\nRep: How do you measure whether training is actually working?\nCustomer: Hard to say, we do not track it well.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: We are too busy right now, maybe next quarter.\nRep: Okay, I will call you later then.\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 4,
+      "objection_handling": 1,
+      "next_steps": 5,
+      "objections": [
+        "timing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1005",
+    "repName": "Meera",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: We use spreadsheets and shadowing.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: We are too busy right now, maybe next quarter.\nRep: Okay, I will call you later then.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 3,
+      "objection_handling": 3,
+      "next_steps": 2,
+      "objections": [
+        "timing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1006",
+    "repName": "Arjun",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Ramp takes around four months.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: What would success look like for you six months from now?\nCustomer: We use spreadsheets and shadowing.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 5,
+      "next_steps": 5,
+      "objections": [
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1007",
+    "repName": "Kavya",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Kavya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: It is mostly manual and slow.\nRep: Our onboarding platform can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 3,
+      "objection_handling": 3,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1008",
+    "repName": "Rohan",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: We use spreadsheets and shadowing.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Hard to say, we do not track it well.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: What would success look like for you six months from now?\nCustomer: We use spreadsheets and shadowing.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: We are too busy right now, maybe next quarter.\nRep: Okay, I will call you later then.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 3,
+      "next_steps": 5,
+      "objections": [
+        "timing",
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1009",
+    "repName": "Rohan",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: We use spreadsheets and shadowing.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 3,
+      "objection_handling": 1,
+      "next_steps": 5,
+      "objections": [
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1010",
+    "repName": "Meera",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: Our training analytics tool has many features and dashboards.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 2,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1011",
+    "repName": "Kavya",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Kavya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: We use spreadsheets and shadowing.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: We use spreadsheets and shadowing.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: What would success look like for you six months from now?\nCustomer: It is mostly manual and slow.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 3,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1012",
+    "repName": "Arjun",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: We use spreadsheets and shadowing.\nRep: How do you measure whether training is actually working?\nCustomer: We use spreadsheets and shadowing.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: We already use another vendor for training.\nRep: Our product is better than theirs.\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 4,
+      "objection_handling": 2,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1013",
+    "repName": "Priya",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Ramp takes around four months.\nRep: How do you measure whether training is actually working?\nCustomer: We use spreadsheets and shadowing.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 4,
+      "objection_handling": 3,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "timing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1014",
+    "repName": "Priya",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Ramp takes around four months.\nRep: How do you measure whether training is actually working?\nCustomer: We use spreadsheets and shadowing.\nRep: What would success look like for you six months from now?\nCustomer: Hard to say, we do not track it well.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 5,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1015",
+    "repName": "Arjun",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: We use spreadsheets and shadowing.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Hard to say, we do not track it well.\nRep: How do you measure whether training is actually working?\nCustomer: We use spreadsheets and shadowing.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 4,
+      "objection_handling": 1,
+      "next_steps": 5,
+      "objections": [
+        "pricing"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1016",
+    "repName": "Kavya",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Kavya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: We use spreadsheets and shadowing.\nRep: Our onboarding platform has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: We already use another vendor for training.\nRep: Our product is better than theirs.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 2,
+      "objection_handling": 3,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "timing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1017",
+    "repName": "Arjun",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: We use spreadsheets and shadowing.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Ramp takes around four months.\nRep: How do you measure whether training is actually working?\nCustomer: We use spreadsheets and shadowing.\nRep: What would success look like for you six months from now?\nCustomer: Ramp takes around four months.\nRep: Our onboarding platform can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 2,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1018",
+    "repName": "Rohan",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Hard to say, we do not track it well.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: We already use another vendor for training.\nRep: Our product is better than theirs.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 3,
+      "objection_handling": 3,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1019",
+    "repName": "Priya",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: Our training analytics tool has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 2,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1020",
+    "repName": "Priya",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: Our sales coaching suite has many features and dashboards.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 1,
+      "objection_handling": 5,
+      "next_steps": 5,
+      "objections": [
+        "timing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1021",
+    "repName": "Kavya",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Kavya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Hard to say, we do not track it well.\nRep: How do you measure whether training is actually working?\nCustomer: Hard to say, we do not track it well.\nRep: What would success look like for you six months from now?\nCustomer: We use spreadsheets and shadowing.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our onboarding platform can help you cut ramp time, based on what you shared.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "BlueOak Logistics intro call #1022",
+    "repName": "Kavya",
+    "customer": "BlueOak Logistics",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Kavya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Hard to say, we do not track it well.\nRep: How do you measure whether training is actually working?\nCustomer: Hard to say, we do not track it well.\nRep: What would success look like for you six months from now?\nCustomer: Ramp takes around four months.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "timing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1023",
+    "repName": "Meera",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Ramp takes around four months.\nRep: Our onboarding platform can help you cut ramp time, based on what you shared.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 3,
+      "objection_handling": 5,
+      "next_steps": 5,
+      "objections": [
+        "timing",
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1024",
+    "repName": "Arjun",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: Our training analytics tool has many features and dashboards.\nCustomer: We already use another vendor for training.\nRep: Our product is better than theirs.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 2,
+      "objection_handling": 3,
+      "next_steps": 2,
+      "objections": [
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1025",
+    "repName": "Kavya",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Kavya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: We use spreadsheets and shadowing.\nRep: How do you measure whether training is actually working?\nCustomer: Hard to say, we do not track it well.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 4,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1026",
+    "repName": "Arjun",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: It is mostly manual and slow.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 4,
+      "objection_handling": null,
+      "next_steps": 2,
+      "objections": []
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1027",
+    "repName": "Meera",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Ramp takes around four months.\nRep: How do you measure whether training is actually working?\nCustomer: Hard to say, we do not track it well.\nRep: What would success look like for you six months from now?\nCustomer: It is mostly manual and slow.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our onboarding platform can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 3,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1028",
+    "repName": "Priya",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Hard to say, we do not track it well.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 3,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "timing"
+      ]
+    }
+  },
+  {
+    "title": "BlueOak Logistics intro call #1029",
+    "repName": "Priya",
+    "customer": "BlueOak Logistics",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Ramp takes around four months.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 3,
+      "objection_handling": 3,
+      "next_steps": 2,
+      "objections": [
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1030",
+    "repName": "Rohan",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: Our training analytics tool has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 1,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "timing"
+      ]
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1031",
+    "repName": "Kavya",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Kavya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Hard to say, we do not track it well.\nRep: How do you measure whether training is actually working?\nCustomer: Ramp takes around four months.\nRep: What would success look like for you six months from now?\nCustomer: Hard to say, we do not track it well.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1032",
+    "repName": "Rohan",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: We use spreadsheets and shadowing.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: It is mostly manual and slow.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our onboarding platform can help you cut ramp time, based on what you shared.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 4,
+      "objection_handling": null,
+      "next_steps": 5,
+      "objections": []
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1033",
+    "repName": "Rohan",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: Our training analytics tool has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 2,
+      "objection_handling": 3,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1034",
+    "repName": "Rohan",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Hard to say, we do not track it well.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: What would success look like for you six months from now?\nCustomer: Hard to say, we do not track it well.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: We are too busy right now, maybe next quarter.\nRep: Okay, I will call you later then.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 1,
+      "next_steps": 5,
+      "objections": [
+        "timing"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1035",
+    "repName": "Rohan",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: Our onboarding platform has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 1,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "timing"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1036",
+    "repName": "Kavya",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Kavya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Ramp takes around four months.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 4,
+      "objection_handling": null,
+      "next_steps": 2,
+      "objections": []
+    }
+  },
+  {
+    "title": "BlueOak Logistics intro call #1037",
+    "repName": "Meera",
+    "customer": "BlueOak Logistics",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: We use spreadsheets and shadowing.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: It is mostly manual and slow.\nRep: How do you measure whether training is actually working?\nCustomer: We use spreadsheets and shadowing.\nRep: What would success look like for you six months from now?\nCustomer: Ramp takes around four months.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 4,
+      "next_steps": 5,
+      "objections": [
+        "timing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1038",
+    "repName": "Priya",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: We use spreadsheets and shadowing.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: What would success look like for you six months from now?\nCustomer: Hard to say, we do not track it well.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: We already use another vendor for training.\nRep: Our product is better than theirs.\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 1,
+      "next_steps": 5,
+      "objections": [
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "BlueOak Logistics intro call #1039",
+    "repName": "Meera",
+    "customer": "BlueOak Logistics",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: It is mostly manual and slow.\nRep: How do you measure whether training is actually working?\nCustomer: Hard to say, we do not track it well.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: I would need approval from my manager before anything.\nRep: Sure, let me know what they say.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 4,
+      "objection_handling": 2,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "timing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1040",
+    "repName": "Priya",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Priya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: Our onboarding platform has many features and dashboards.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 2,
+      "objection_handling": 5,
+      "next_steps": 5,
+      "objections": [
+        "timing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "BlueOak Logistics intro call #1041",
+    "repName": "Meera",
+    "customer": "BlueOak Logistics",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: Our sales coaching suite has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: We already use another vendor for training.\nRep: Our product is better than theirs.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 2,
+      "objection_handling": 3,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "BlueOak Logistics intro call #1042",
+    "repName": "Arjun",
+    "customer": "BlueOak Logistics",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: Our sales coaching suite has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 1,
+      "objection_handling": 5,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "timing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1043",
+    "repName": "Arjun",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: Hard to say, we do not track it well.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 3,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Acme Retail intro call #1044",
+    "repName": "Arjun",
+    "customer": "Acme Retail",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Hard to say, we do not track it well.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: It is mostly manual and slow.\nRep: Our onboarding platform can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 3,
+      "objection_handling": 3,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1045",
+    "repName": "Meera",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: We use spreadsheets and shadowing.\nRep: How do you measure whether training is actually working?\nCustomer: We use spreadsheets and shadowing.\nRep: What would success look like for you six months from now?\nCustomer: It is mostly manual and slow.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our onboarding platform can help you cut ramp time, based on what you shared.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": null,
+      "next_steps": 5,
+      "objections": []
+    }
+  },
+  {
+    "title": "Zenith Pharma intro call #1046",
+    "repName": "Rohan",
+    "customer": "Zenith Pharma",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: Our onboarding platform has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 1,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "pricing"
+      ]
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1047",
+    "repName": "Meera",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Meera from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: Ramp takes around four months.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: We use spreadsheets and shadowing.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: What would success look like for you six months from now?\nCustomer: It is mostly manual and slow.\nRep: Our sales coaching suite can help you cut ramp time, based on what you shared.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: I understand, that is a fair point. Many teams your size see the ROI within one quarter because ramp time drops.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Okay, thanks for your time, talk soon.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 5,
+      "next_steps": 2,
+      "objections": [
+        "pricing",
+        "competitor",
+        "authority"
+      ]
+    }
+  },
+  {
+    "title": "Nimbus Fintech intro call #1048",
+    "repName": "Arjun",
+    "customer": "Nimbus Fintech",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Arjun from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: Our training analytics tool has many features and dashboards.\nCustomer: Honestly the price feels expensive for a team our size.\nRep: Well, that is our standard price.\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 1,
+      "objection_handling": 3,
+      "next_steps": 5,
+      "objections": [
+        "pricing",
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Vertex Telecom intro call #1049",
+    "repName": "Kavya",
+    "customer": "Vertex Telecom",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Kavya from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: How does your team onboard new sales reps today?\nCustomer: It is mostly manual and slow.\nRep: What is the biggest challenge your managers face with coaching?\nCustomer: It is mostly manual and slow.\nRep: How do you measure whether training is actually working?\nCustomer: It is mostly manual and slow.\nRep: What would success look like for you six months from now?\nCustomer: We use spreadsheets and shadowing.\nRep: So what I am hearing is that ramp time is the main pain for your team.\nRep: Our training analytics tool can help you cut ramp time, based on what you shared.\nCustomer: We are too busy right now, maybe next quarter.\nRep: That makes sense. What if we start with a two-week pilot for one team so it does not disrupt the quarter?\nCustomer: We already use another vendor for training.\nRep: Good question to raise. For example, one customer kept their existing tool and used us only for call coaching.\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 5,
+      "objection_handling": 5,
+      "next_steps": 5,
+      "objections": [
+        "timing",
+        "competitor"
+      ]
+    }
+  },
+  {
+    "title": "Lotus Foods intro call #1050",
+    "repName": "Rohan",
+    "customer": "Lotus Foods",
+    "transcript": "Rep: Hi, thanks for taking the time today. I am Rohan from PitchPilot.\nCustomer: Thanks, happy to chat. We have about fifteen minutes.\nRep: Our sales coaching suite has many features and dashboards.\nCustomer: I would need approval from my manager before anything.\nRep: That makes sense. What if I prepare a one-page summary you can share with your manager?\nRep: Can we book a demo on Thursday at 3 pm with your team? I will send you the calendar invite today.\nCustomer: Sounds good, thank you.",
+    "labels": {
+      "discovery": 1,
+      "objection_handling": 5,
+      "next_steps": 5,
+      "objections": [
+        "authority"
+      ]
+    }
+  }
+]
