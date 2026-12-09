@@ -7,3 +7,5 @@ uploads/
 dump.rdb
 
 .early.coverage
+# macOS Finder metadata
+.DS_Store
