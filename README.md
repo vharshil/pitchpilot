@@ -1,131 +1,95 @@
-# 🎯 PitchPilot: AI Sales Call Coach
+# PitchPilot
 
-PitchPilot scores sales-call transcripts against a coaching rubric using an LLM. It then **checks every quote the model cites against the transcript** and drops any it can't find. Managers can run full-text search across all calls and see which objections come up most and how well each rep handles them.
+A small tool that coaches sales reps from their call transcripts.
 
-**Stack:** Node.js · TypeScript · Express · MongoDB · Redis (BullMQ queue, cache, rate limiting) · Elasticsearch · Claude API (tool calling) · AWS S3 / EC2 · Docker · Jest · GitHub Actions
+You upload a transcript, and an LLM scores the call on six things a sales manager usually looks for: discovery questions, listening, how well value is explained, objection handling, next steps and overall professionalism. It also picks out the objections the customer raised (pricing, timing, competitor and so on) and whether the rep dealt with them.
 
----
+The part I cared most about is trust. LLMs sometimes "quote" things nobody said, which makes coaching feedback useless. So every quote the model returns is checked against the actual transcript, and anything that can't be found is thrown away.
 
-## Features
+Managers can also search across all calls ("show me calls where budget came up") and see which objections come up most for each rep.
 
-- **Upload** a transcript as JSON or a `.txt` file (`Rep: …` / `Customer: …` lines). The API answers `202 Accepted` right away, and scoring runs in the background.
-- **LLM scorecard** with six criteria (discovery, active listening, value articulation, objection handling, next steps, professionalism), each scored 1–5 with coaching notes and quoted evidence. Objections are detected and classified (pricing, timing, competitor, authority, need).
-- **Structured output via tool calling.** The model has to answer by calling a `submit_scorecard` tool whose input is a JSON Schema. The response is then validated with Zod before it is stored.
-- **Hallucination guard.** Every evidence quote and every objection is matched against the transcript: exact match first, then a fuzzy match based on in-order word overlap (LCS). Invented quotes are dropped. A criterion whose evidence was all invented is flagged `unsupported`.
-- **Deterministic metrics in code:** talk-to-listen ratio, question counts, longest monologue. The overall score is also computed in code. LLMs are bad at arithmetic, so the model is never asked to do it.
-- **Elasticsearch search:** full-text search over transcripts with highlighted snippets, filters by rep, objection and minimum score, and aggregations for objection frequency, handled rate and per-rep averages.
-- **Redis:** a BullMQ job queue (3 retries, exponential backoff), a cache-aside layer for search with version-based invalidation, and a fixed-window rate limiter on uploads.
-- **Storage:** raw transcripts go to S3 when `S3_BUCKET` is set, otherwise to local disk.
-- **Offline evaluation:** `npm run eval` reports the model's agreement with human labels (MAE, exact match, within ±1), objection-detection precision/recall, and the grounding rejection rate.
-- **Mock mode:** `LLM_PROVIDER=mock` runs a rule-based scorer, so the whole app and all tests work without an API key.
+## Stack
 
-## Architecture
+Node.js, TypeScript, Express, MongoDB, Redis (BullMQ), Elasticsearch, Claude API, S3, Docker, Jest, GitHub Actions.
+
+## How it works
 
 ```mermaid
 flowchart LR
-  UI[Web UI] -->|POST /api/calls| API[Express API]
-  API -->|raw transcript| S3[(S3 / disk)]
-  API -->|call doc, status=queued| M[(MongoDB)]
-  API -->|enqueue job| Q[[Redis + BullMQ]]
+  UI[Web UI] -->|upload| API[Express API]
+  API -->|raw file| S3[(S3 / disk)]
+  API -->|call, status=queued| M[(MongoDB)]
+  API -->|job| Q[[Redis queue]]
   Q --> W[Worker]
-  W -->|prompt + tool schema| LLM[Claude API]
-  LLM -->|scorecard JSON| W
-  W -->|Zod validate → grounding check → score| W
+  W -->|transcript| LLM[Claude API]
+  W -->|validate, check quotes, score| W
   W -->|status=scored| M
   W -->|index| ES[(Elasticsearch)]
-  UI -->|GET /api/search, /api/analytics| API
-  API -->|cache-aside| R[(Redis cache)]
-  R -.miss.-> ES
+  UI -->|search, analytics| API
+  API --> ES
 ```
 
-**Why a queue?** LLM calls take seconds and sometimes fail. Putting them behind a queue keeps uploads fast, lets failed jobs retry with backoff, and lets you add more workers when load grows. The API and the workers scale separately.
+1. The API saves the transcript and returns straight away (202). Scoring an LLM call takes a few seconds and can fail, so it runs in a background worker through a Redis queue, with 3 retries.
+2. The worker asks the model to reply through a tool call, so the answer comes back as JSON in a fixed shape instead of free text.
+3. That JSON is validated with Zod. Model output is treated like any other untrusted input.
+4. Every quote is matched against the transcript: an exact match first, then a word-level LCS match that allows small differences (80% threshold). Quotes that fail are dropped, and the criterion is flagged.
+5. The overall score and the talk-ratio stats are computed in code, not by the model.
+6. The result goes to MongoDB (the source of truth) and Elasticsearch (for search and aggregations). Search results are cached in Redis, and the cache is invalidated with a version number whenever a new call is indexed.
 
-**Why both MongoDB and Elasticsearch?** MongoDB is the source of truth: each call is one document with nested segments and a scorecard. Elasticsearch is a derived index built for full-text search and aggregations. If it is lost, it can be rebuilt from MongoDB.
+## Running it locally
 
-## Project layout
-
-```
-src/
-  app.ts               Express app built from injected dependencies
-  bootstrap.ts         wires real Mongo / Redis / ES / S3 / LLM
-  server.ts, worker.ts entry points (API and background worker)
-  types.ts             domain types + interfaces (ports)
-  lib/transcript.ts    transcript parser + conversation metrics
-  scoring/
-    schema.ts          rubric, Zod schemas, JSON Schema for the tool
-    llm.ts             Anthropic client (tool calling) + mock client
-    scorer.ts          prompt → validate → ground → score
-    grounding.ts       hallucination guard (exact + LCS fuzzy match)
-  jobs/processCall.ts  the background job
-  routes/              /api/calls, /api/search, /api/analytics
-  services/            ES search, Redis cache, BullMQ queue, S3 storage
-  repo/                MongoDB repository + in-memory versions for tests
-public/index.html      single-page UI (upload, calls, search, analytics)
-scripts/               seed data, eval-set generator, evaluation
-tests/                 Jest + Supertest (37 tests)
-```
-
-## Run locally
-
-Requirements: Node 22 and Docker.
+You need Node 20+ and Docker.
 
 ```bash
-cp .env.example .env              # LLM_PROVIDER=mock works with no key
+cp .env.example .env
 docker compose up -d mongo redis elasticsearch
 npm install
-npm run dev                       # API + UI on http://localhost:3000
-npm run dev:worker                # in a second terminal
-npm run seed -- 50                # upload 50 sample calls
+npm run dev            # API + UI on http://localhost:3000
+npm run dev:worker     # second terminal
+npm run seed -- 50     # load 50 sample calls
 ```
 
-To run everything in containers: `docker compose up --build`.
-
-To use the real LLM, set `LLM_PROVIDER=anthropic` and `ANTHROPIC_API_KEY=...` in `.env`.
+It runs without an API key by default (`LLM_PROVIDER=mock` uses a simple rule-based scorer). To use the real model, set `LLM_PROVIDER=anthropic` and `ANTHROPIC_API_KEY` in `.env`.
 
 ## Tests
 
 ```bash
-npm test               # 37 unit + API tests, no external services needed
-npm run test:coverage
+npm test
 ```
 
-Tests use in-memory fakes for MongoDB, Elasticsearch, S3 and the queue. This works because every route depends on an interface, not a concrete client (dependency injection).
+37 tests, covering the transcript parser, the quote check, the scoring pipeline and the API. They run without Docker because the routes depend on interfaces, and the tests pass in in-memory versions of the database, queue and search.
 
 ## Evaluation
 
 ```bash
-npm run eval:make                                   # starter set: 50 synthetic labeled calls
-npm run eval                                        # mock baseline
-LLM_PROVIDER=anthropic ANTHROPIC_API_KEY=... npm run eval
+npm run eval
 ```
 
-The synthetic set exists so the pipeline can run end to end. **For real numbers, hand-label 30–50 realistic calls** in the same JSON format (`data/eval/labeled.json`) and evaluate the real model on those.
-
-## Deploy to AWS (simple path)
-
-1. **S3:** create a private bucket, for example `pitchpilot-transcripts-<you>`.
-2. **IAM role:** create one for EC2 that grants only `s3:PutObject` on that bucket (least privilege). The app picks it up automatically, so no access keys go in `.env`.
-3. **EC2:** launch a t3.medium running Amazon Linux or Ubuntu, attach the role, and in the security group open port 22 to your IP only and port 3000 (or 80 behind Nginx).
-4. Install Docker, clone the repo, create `.env` with `S3_BUCKET` and `AWS_REGION`, then run `docker compose up -d --build`.
-5. Optional upgrades: Amazon OpenSearch instead of self-hosted Elasticsearch, ElastiCache for Redis, MongoDB Atlas, and ECS instead of a bare EC2 box.
+This compares the scorer against labeled calls in `data/eval/labeled.json` and prints how often it agrees with the human score (within 1 point), objection precision/recall, and how many quotes the check rejected. The included set is synthetic and only proves the pipeline works; real results need hand-labeled calls.
 
 ## API
 
-| Method | Path | Notes |
+| Method | Path | What it does |
 |---|---|---|
-| POST | `/api/calls` | JSON `{title, repName, customer?, transcript}` or multipart with file field `transcript`. Returns `202 {id, status}`. Rate-limited per IP. |
-| GET | `/api/calls?rep=&status=&limit=` | List of calls (segments omitted) |
-| GET | `/api/calls/:id` | Full call with scorecard, grounding report and segments |
-| POST | `/api/calls/:id/rescore` | Re-queue scoring |
-| GET | `/api/search?q=&rep=&objection=&minScore=&page=&size=` | Full-text search with highlights. Cached in Redis. |
-| GET | `/api/analytics` | Objection frequency and handled rate; per-rep average score and talk ratio |
-| GET | `/health` | Liveness check |
+| POST | `/api/calls` | Upload a transcript (JSON or `.txt` file). Rate-limited per IP. |
+| GET | `/api/calls` | List calls, filter by `rep` or `status` |
+| GET | `/api/calls/:id` | One call with its scorecard |
+| POST | `/api/calls/:id/rescore` | Score it again |
+| GET | `/api/search` | Full-text search with highlights; filters `rep`, `objection`, `minScore` |
+| GET | `/api/analytics` | Objection counts and per-rep averages |
 
-## How I used AI coding tools
+## Deploying
 
-> Fill this section in with your own experience. Interviewers at AI-native companies ask about it.
+I ran it on a single EC2 instance with Docker Compose, with transcripts stored in a private S3 bucket. The instance uses an IAM role that can only write to that bucket, so no AWS keys live in the code or `.env`. Elasticsearch needs about 1 GB of memory, so a t3.medium is the smallest size that works comfortably.
 
-- Which tool you used (Claude Code, Cursor or Copilot) and for which parts: scaffolding, tests, the Elasticsearch query DSL, and so on.
-- How you gave it context: the rubric, the interfaces in `types.ts`, the constraints.
-- What it got wrong and how you caught it, with real examples. Possible ones: an outdated SDK parameter, a fuzzy-match threshold that failed a test, a missing `maxRetriesPerRequest: null` for BullMQ.
-- Your rule: no generated code is merged until it passes typecheck and tests and you can explain every line of it.
+## Known limitations
+
+- The UI polls for results. WebSockets would be nicer.
+- The rate limiter uses a fixed window, so bursts at the edge of a minute get through. A sliding window would fix that.
+- Only text transcripts for now. Audio would need a speech-to-text step first.
+- The prompt tells the model to ignore instructions inside the transcript, but prompt injection isn't fully solved; the schema and quote checks limit what an injected instruction can do.
+
+## AI tools
+
+I built this with Claude as a coding assistant, then went through the code, ran the tests and fixed what was wrong. A couple of things it got wrong that the tests caught: it used a `temperature` parameter the current SDK no longer accepts, and the first version of the quote matcher rejected a real quote that had one extra word.
+
